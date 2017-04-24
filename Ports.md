@@ -1,6 +1,7 @@
 - [Atom "jellybeans"](https://atom.io/themes/jellybeans)
 - [Atom "jellybeans-syntax"](https://atom.io/themes/jellybeans-syntax)
 - [Emacs "jbeans"](https://github.com/synic/jbeans-emacs)
+- [Emacs "jellybeans-plus"](https://github.com/jsmestad/jellybeans-plus-theme)
 - [Emacs "ujelly"](https://github.com/marktran/color-theme-ujelly)
 - [Various terminals](https://github.com/mbadolato/iTerm2-Color-Schemes)
 - [Visual Studio](https://studiostyl.es/schemes/jellybeans)
