@@ -4,6 +4,7 @@
 - [Emacs "jellybeans-plus"](https://github.com/jsmestad/jellybeans-plus-theme)
 - [Emacs "ujelly"](https://github.com/marktran/color-theme-ujelly)
 - [Various terminals](https://github.com/mbadolato/iTerm2-Color-Schemes)
+- [iTerm2](https://github.com/monkinco/jellybeans-iterm2)
 - [Visual Studio](https://studiostyl.es/schemes/jellybeans)
 - [dircolors (GNU ls)](https://github.com/peterhellberg/dircolors-jellybeans)
 - [gnome-terminal](http://django-notes.blogspot.ca/2012/11/gnome-terminal-jellybeans-theme.html)
